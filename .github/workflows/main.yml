@@ -1,0 +1,39 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<머리>
+ <meta charset="utf-8">
+ <meta 이름="viewport" 콘텐츠="width=장치 너비, 초기 스케일=1.0">
+ <title>로그인</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com ">
+ <link rel="preconnect" href="https://fonts.gstatic.com " 교차 출처>
+ 링크 href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght @400;700&패밀리=Roboto:wight@400;700&display=swap" rel="스타일시트">
+ <링크 rel="스타일시트" href="style.css">
+</머리>
+<바디>
+ <form ID="register-form" 이름="register">
+ <h1 클래스="register-title">회원가입</h1>
+ <div id= "email-field">
+ <="이메일" 라벨>
+ 이메일
+ </label>
+ <입력 ID="email" 이름="email" 타입="email" 플레이스홀더="이메일">
+ <div class="error-message"></div>
+ </div>
+ <div id="비밀번호 필드">
+ <="비밀번호" 라벨>
+ 비밀번호
+ </label>
+ <입력 ID="비밀번호" 이름="비밀번호" 유형="비밀번호" 자리 표시자="비밀번호">
+ <입력 이름="비밀번호-repeat" 유형="비밀번호" 자리 표시자="비밀번호 확인">
+ <div class="error-message"></div>
+ </div>
+ <버튼 유형="submit">
+ 가입하기
+ </버튼>
+ <div class="login-message">
+ 계정이 이미 있다면,<a href="/login">로그인</a>
+ </div>
+ </형식>
+ <script src="script.js"></script>
+</body>
+</html>
